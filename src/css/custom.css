@@ -1,0 +1,99 @@
+@import 'katex/dist/katex.min.css';
+
+/**
+ * Any CSS included here will be global. The classic template
+ * bundles Infima by default. Infima is a CSS framework designed to
+ * work well for content-centric websites.
+ */
+
+/* You can override the default Infima variables here. */
+:root {
+  --ifm-font-size-base: 15px;
+  --ifm-line-height-base: 1.7;
+  --ifm-heading-font-weight: 600;
+  --ifm-code-font-size: 90%;
+  --doc-sidebar-width: 250px !important;
+}
+
+/* 게시물 및 문서 제목 */
+article header h1,
+article header h2,
+.markdown h1 {
+  font-size: 1.8rem;
+  font-weight: 600;
+}
+
+/* 문단 제목 */
+.markdown h2 {
+  font-size: 1.4rem;
+  margin-top: 1.8rem;
+  margin-bottom: 0.7rem;
+}
+
+.markdown h3 {
+  font-size: 1.2rem;
+  margin-top: 1.4rem;
+  margin-bottom: 0.6rem;
+}
+
+.markdown h4 {
+  font-size: 1.05rem;
+}
+
+/* 본문 간격 */
+.markdown p {
+  margin-bottom: 0.8rem;
+}
+
+.markdown details {
+  background: transparent;
+  color: var(--ifm-font-color-base);
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  padding: 0.3rem 0;
+}
+
+.markdown details > summary {
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.markdown blockquote {
+  background: transparent;
+  border-left: 3px solid var(--ifm-color-emphasis-300);
+  box-shadow: none;
+}
+
+@media (min-width: 997px) {
+  /* Algorithms, Team Note */
+  html:root {
+    --doc-sidebar-width: 240px !important;
+  }
+
+  /* 왼쪽 사이드바 */
+  .blog-wrapper aside.col--3 {
+    flex: 0 0 18%;
+    max-width: 18%;
+  }
+
+  /* 본문 */
+  .blog-wrapper main.col--7 {
+    flex: 0 0 65%;
+    max-width: 65%;
+    min-width: 0;
+  }
+
+  /* 오른쪽 목차 */
+  .blog-wrapper .col--2 {
+    flex: 0 0 17%;
+    max-width: 17%;
+  }
+}
+
+/* 블로그 목록에서 게시물 사이 구분선 */
+.blog-list-page article:not(:last-of-type) {
+  border-bottom: 1px solid var(--ifm-color-emphasis-300);
+  padding-bottom: 1.5rem;
+  margin-bottom: 1.5rem;
+}
